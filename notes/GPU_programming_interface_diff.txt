@@ -1,0 +1,9 @@
+OpenGL: cross-platform - easiest to learn - costing performance and control (still work but not lots of update)
+
+Direct3D: Microsoft's window and xbox , ver12 is like Vulkan
+
+Vulkan: morden crossplatform Successor of OpenGL, gives the most control and use multiple CPU cores well, needs more codes
+
+Extra: 
+
+MoltenVK:  layers a subset of the high-performance, industry-standard Vulkan graphics and compute API over Apple's Metal graphics framework, enabling Vulkan applications to run on macOS, iOS and tvOS.
